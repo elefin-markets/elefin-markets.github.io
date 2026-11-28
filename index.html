@@ -1,0 +1,1101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="48x48"/>
+    <title>
+      Elefin Trading™ | Forex, CFDs, MT4 & MT5.
+    </title>
+    <meta
+      name="description"
+      content="Explore Elefin forex and CFD markets, account types, MT4, MT5 and WebTerminal platforms, trading conditions, funding information and important risk checks."
+    />
+    <meta
+      name="keywords"
+      content="Elefin, Elefin broker, Elefin trading, Elefin forex broker, Elefin trading platform, Elefin official website, Elefin online trading, Elefin CFD trading, Elefin markets, Elefin trading account"
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#101114" />
+    <link rel="canonical" href="https://elefin-markets.github.io/" />
+    <style>
+      :root {
+        --bg: #f5f6f7;
+        --ink: #17191d;
+        --muted: #656b73;
+        --dark: #101114;
+        --panel: #1a1d22;
+        --accent: #c9ff35;
+        --accent2: #a9e91b;
+        --line: #e2e5e8;
+        --white: #fff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.75 Inter,
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Arial,
+          sans-serif;
+      }
+      a {
+        color: inherit;
+      }
+      .wrap {
+        width: min(1160px, 92%);
+        margin: auto;
+      }
+      .top {
+        background: var(--dark);
+        color: white;
+        border-bottom: 1px solid #ffffff18;
+      }
+      .nav {
+        min-height: 76px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 22px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        font-weight: 900;
+        font-size: 1.25rem;
+        letter-spacing: -0.5px;
+      }
+      .mark {
+        width: 38px;
+        height: 38px;
+        background: var(--accent);
+        color: #101114;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        font-weight: 1000;
+        font-size: 1.35rem;
+        transform: skew(-8deg);
+      }
+      .links {
+        display: flex;
+        gap: 22px;
+        flex-wrap: wrap;
+      }
+      .links a {
+        text-decoration: none;
+        color: #d6d8dc;
+        font-size: 0.9rem;
+      }
+      .links a:hover {
+        color: var(--accent);
+      }
+      .hero {
+        background:
+          radial-gradient(ellipse at 80% 15%, #3b4225 0, transparent 36%),
+          linear-gradient(125deg, #101114, #202329);
+        color: white;
+        padding: 76px 0 82px;
+      }
+      .eyebrow {
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 0.76rem;
+        font-weight: 850;
+      }
+      .hero h1 {
+        font-size: clamp(2.5rem, 5vw, 4.7rem);
+        line-height: 1.04;
+        letter-spacing: -2px;
+        max-width: 850px;
+        margin: 15px 0 20px;
+      }
+      .hero p {
+        color: #c6c9ce;
+        max-width: 760px;
+        font-size: 1.1rem;
+      }
+      .btn {
+        display: inline-block;
+        margin: 12px 10px 0 0;
+        padding: 12px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 850;
+        background: var(--accent);
+        color: #111;
+      }
+      .btn.alt {
+        background: transparent;
+        border: 1px solid #747a83;
+        color: #fff;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+        margin-top: 38px;
+      }
+      .stat {
+        padding: 17px;
+        border: 1px solid #ffffff25;
+        background: #ffffff09;
+        border-radius: 10px;
+      }
+      .stat strong {
+        display: block;
+        color: var(--accent);
+        font-size: 1.5rem;
+      }
+      .stat span {
+        font-size: 0.85rem;
+        color: #c6c9ce;
+      }
+      main {
+        padding: 38px 0 70px;
+      }
+      .intro {
+        font-size: 1.08rem;
+      }
+      .notice {
+        background: #fff8df;
+        border: 1px solid #f0d88b;
+        border-left: 5px solid #d7a800;
+        padding: 17px 20px;
+        border-radius: 8px;
+        margin: 25px 0;
+      }
+      .risk {
+        background: #fff0ee;
+        border-color: #e6a19a;
+        border-left-color: #c64234;
+      }
+      h2 {
+        font-size: 1.8rem;
+        line-height: 1.25;
+        letter-spacing: -0.5px;
+        margin: 42px 0 12px;
+      }
+      h3 {
+        font-size: 1.15rem;
+        margin: 0 0 8px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin: 24px 0;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 22px;
+        box-shadow: 0 5px 18px #1111;
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+      }
+      .icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 9px;
+        background: #efffc9;
+        color: #26320c;
+        display: grid;
+        place-items: center;
+        font-weight: 900;
+        margin-bottom: 13px;
+      }
+      .two {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+      .darkbox {
+        background: var(--dark);
+        color: white;
+        padding: 25px;
+        border-radius: 12px;
+        margin: 28px 0;
+      }
+      .darkbox h2 {
+        margin: 0 0 10px;
+      }
+      .darkbox p {
+        color: #c6c9ce;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+        margin: 18px 0;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 13px 15px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      th {
+        background: #202329;
+        color: white;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      ul,
+      ol {
+        padding-left: 24px;
+      }
+      li {
+        margin: 7px 0;
+      }
+      .faq {
+        padding: 17px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .faq h3 {
+        margin-bottom: 5px;
+      }
+      .faq p {
+        margin: 0;
+        color: var(--muted);
+      }
+      .sources a {
+        color: #3d5d00;
+        overflow-wrap: anywhere;
+      }
+      .foot {
+        background: #101114;
+        color: #c6c9ce;
+        padding: 28px 0;
+        font-size: 0.9rem;
+      }
+      .foot strong {
+        color: white;
+      }
+      .foot a {
+        color: var(--accent);
+      }
+      @media (max-width: 780px) {
+        .links {
+          display: none;
+        }
+        .hero {
+          padding: 55px 0;
+        }
+        .stats {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .cards,
+        .two {
+          grid-template-columns: 1fr;
+        }
+        h2 {
+          font-size: 1.5rem;
+        }
+        table {
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap nav">
+        <div class="brand">
+          <span class="mark">E</span
+          ><span
+            >ELEFIN
+            <small
+              style="font-size: 0.62rem; color: #aeb3bb; letter-spacing: 1.5px"
+              >TRADING GUIDE</small
+            ></span
+          >
+        </div>
+        <nav class="links" aria-label="Main navigation">
+          <a href="#overview">Overview</a><a href="#markets">Markets</a
+          ><a href="#accounts">Accounts</a><a href="#platforms">Platforms</a
+          ><a href="#risks">Risk checks</a><a href="#faq">FAQs</a>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Markets · Platforms · Trading conditions</div>
+        <h1>A practical guide to the Elefin trading platform</h1>
+        <p>
+          Understand the markets, account structures, trading platforms and key
+          checks associated with Elefin. This independent guide combines
+          information published by Elefin with external regulatory and review
+          resources so readers can assess both the advertised features and the
+          risks before making a decision.
+        </p>
+        <a
+          class="btn"
+          href="https://elefin-markets.github.io/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Visit Elefin website ↗</a
+        >
+        <a class="btn alt" href="#risk-review"
+          >Read the important risk checks</a
+        >
+        <div class="stats">
+          <div class="stat">
+            <strong>300+</strong
+            ><span>Instruments claimed on Elefin's homepage</span>
+          </div>
+          <div class="stat">
+            <strong>MT4 / MT5</strong
+            ><span>Platform options listed by Elefin</span>
+          </div>
+          <div class="stat">
+            <strong>2</strong><span>Advertised account categories</span>
+          </div>
+          <div class="stat">
+            <strong>CFDs</strong
+            ><span>Leveraged derivatives carry high risk</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <main class="wrap">
+      <p class="intro">
+        Elefin presents itself as an online forex and multi-asset CFD trading
+        provider. Its website describes access to currency pairs, indices,
+        cryptocurrency CFDs, shares, metals and energy markets, alongside
+        trading access through MetaTrader and a browser-based terminal. This
+        page explains those claims in plain language, outlines the account and
+        platform information displayed on the company website, and highlights
+        due-diligence questions that matter before funding any trading account.
+      </p>
+
+      <div class="notice risk">
+        <strong>Important risk and due-diligence notice:</strong> This is an
+        independent informational guide, not an official Elefin page and not a
+        recommendation to open an account. Elefin's website states that Elefin
+        Ltd is registered in Saint Lucia under registration number 2026-00297. A
+        company registration is not the same as a financial-services licence.
+        Saint Lucia's Financial Services Regulatory Authority has stated that
+        forex brokerage and CFD activities are not licensed or regulated by the
+        Authority under the current framework. Verify the legal entity,
+        regulatory permissions and protections applicable to you before
+        depositing money.
+      </div>
+
+      <section id="overview">
+        <h2>1. What is Elefin?</h2>
+        <p>
+          Elefin describes itself as a broker offering access to global markets
+          through contracts for difference, commonly called CFDs, and
+          foreign-exchange products. A CFD is a derivative contract that lets a
+          trader speculate on the price movement of an underlying market without
+          owning the underlying asset. For example, a trader may take a position
+          on the price of a currency pair, gold, a stock index or a
+          cryptocurrency. The gain or loss depends on the change in the contract
+          price and the size of the position, after applicable spreads,
+          commissions, financing and other costs.
+        </p>
+        <p>
+          The official website highlights a friction-free trading experience,
+          execution technology, account options, market coverage and customer
+          support. It also describes access to more than 300 instruments. These
+          are the broker's own product descriptions and should be treated as
+          advertised information rather than an independent performance
+          assessment. Trading conditions can change, and the instrument list
+          visible after account approval may vary according to the account,
+          platform, jurisdiction and current product availability.
+        </p>
+        <p>
+          Elefin's Help Centre describes registration, identity verification,
+          account funding and access to trading platforms as part of the client
+          onboarding journey. As with any financial service, prospective users
+          should read the client agreement, execution policy, costs, withdrawal
+          rules, privacy policy and risk disclosures before sharing identity
+          documents or transferring funds. Do not rely solely on promotional
+          summaries or social-media recommendations when evaluating a broker.
+        </p>
+      </section>
+
+      <section id="markets">
+        <h2>2. Markets and instruments available</h2>
+        <p>
+          Elefin's markets page groups its offering into several broad asset
+          classes. The availability of a particular instrument, contract
+          specification, trading session and margin requirement should always be
+          checked in the live platform or current product schedule.
+        </p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">FX</div>
+            <h3>Forex</h3>
+            <p>
+              Currency pairs from major, minor and exotic categories. Forex
+              prices can respond quickly to central-bank decisions, inflation
+              data, employment releases and geopolitical events.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">IDX</div>
+            <h3>Indices</h3>
+            <p>
+              Contracts linked to selected global stock-market indices. Index
+              CFDs can be affected by company earnings, interest rates, economic
+              data and market sentiment.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">₿</div>
+            <h3>Cryptocurrency CFDs</h3>
+            <p>
+              Price exposure to digital assets such as Bitcoin and Ether without
+              necessarily holding coins in a personal crypto wallet. Crypto
+              markets can be exceptionally volatile.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">STK</div>
+            <h3>Share CFDs</h3>
+            <p>
+              Contracts linked to selected listed companies. Check whether
+              corporate actions, dividends and overnight adjustments affect the
+              contract you intend to trade.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">Au</div>
+            <h3>Metals</h3>
+            <p>
+              Precious metals such as gold, silver and platinum. Prices may
+              react to currency movements, real yields, central-bank demand and
+              risk sentiment.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">OIL</div>
+            <h3>Energy and commodities</h3>
+            <p>
+              Energy products such as crude oil and natural gas, plus other
+              commodity contracts where offered. Supply disruptions and
+              scheduled reports can move prices sharply.
+            </p>
+          </article>
+        </div>
+        <p>
+          Multi-asset access can be convenient for traders who want to monitor
+          different markets from one account, but it does not remove the risks
+          of derivatives. Instruments that appear to represent different assets
+          may still share common risk drivers. For example, a sharp move in the
+          US dollar can affect several currency pairs and commodity prices at
+          the same time. A portfolio containing multiple correlated CFD
+          positions may therefore be less diversified than it first appears.
+        </p>
+      </section>
+
+      <section id="accounts">
+        <h2>3. Elefin account types and advertised conditions</h2>
+        <p>
+          Elefin's homepage describes Standard and PRO account categories. The
+          published headline conditions below are reproduced as a summary of the
+          broker's own website and may change. They are not a guarantee that
+          every client will receive the same spread, leverage or execution
+          outcome. Read the latest account specification and client agreement
+          before opening or funding an account.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Standard account</th>
+              <th>PRO account</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Advertised minimum deposit</td>
+              <td>From $50</td>
+              <td>From $500</td>
+            </tr>
+            <tr>
+              <td>Advertised spread</td>
+              <td>From 1.0 pip</td>
+              <td>From 0.3 pips</td>
+            </tr>
+            <tr>
+              <td>Commission shown on homepage</td>
+              <td>Zero</td>
+              <td>Zero</td>
+            </tr>
+            <tr>
+              <td>Advertised maximum leverage</td>
+              <td>Up to 1:2000</td>
+              <td>Up to 1:2000</td>
+            </tr>
+            <tr>
+              <td>Platforms named</td>
+              <td>MetaTrader 5 and Elefin WebTerminal</td>
+              <td>MetaTrader 5 and Elefin WebTerminal</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          A minimum deposit is an entry requirement, not a recommended trading
+          budget. A low minimum does not make leveraged trading low risk. A
+          spread described as “from” is generally a minimum or best-case figure,
+          not necessarily the spread available on every instrument at every
+          time. Spreads may widen during volatile conditions, market openings,
+          news releases or periods of lower liquidity. Ask whether additional
+          charges apply, including swap or financing costs, currency conversion,
+          payment-provider charges, inactivity fees or withdrawal fees.
+        </p>
+        <p>
+          Elefin's website advertises maximum leverage of up to 1:2000. Leverage
+          allows a trader to control a larger notional position with a smaller
+          margin deposit, but it also magnifies losses. A relatively small
+          adverse price move can consume a substantial share of account equity
+          and may trigger a margin close-out. The maximum figure is not
+          necessarily available for every instrument, client category or
+          jurisdiction. Understand the margin rules and test position sizing
+          before considering any leveraged trade.
+        </p>
+      </section>
+
+      <section id="platforms">
+        <h2>4. Trading platforms: MT4, MT5 and WebTerminal</h2>
+        <p>
+          Elefin's platform information describes access through MetaTrader 5,
+          MetaTrader 4 and its browser-based WebTerminal. Platform features are
+          not the same as broker protections: MetaTrader is software, while the
+          broker is responsible for the account relationship, execution
+          arrangements, custody or handling of client money, and the terms under
+          which products are offered.
+        </p>
+        <div class="two">
+          <article class="card">
+            <h3>MetaTrader 5 (MT5)</h3>
+            <p>
+              MT5 is a multi-asset trading platform with charting, technical
+              indicators, multiple order types and support for automated
+              strategies. Elefin describes MT5 access across desktop, web and
+              mobile devices. Confirm the correct broker server and account
+              credentials using the official client portal or onboarding
+              instructions.
+            </p>
+          </article>
+          <article class="card">
+            <h3>MetaTrader 4 (MT4)</h3>
+            <p>
+              MT4 is widely used in forex trading and is known for charting
+              tools, custom indicators and Expert Advisors. Elefin's platform
+              page lists a classic MT4 option. Confirm whether it is enabled for
+              your account and which instruments are available on that specific
+              server.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Elefin WebTerminal</h3>
+            <p>
+              The WebTerminal is presented as a browser-based way to access
+              trading tools without installing a desktop terminal. Browser
+              access can be useful when switching devices, but users should
+              avoid public computers, keep their browser updated and sign out
+              after each session.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Mobile access</h3>
+            <p>
+              Mobile MT4 or MT5 apps can make it easier to monitor positions and
+              alerts while away from a desk. Small screens can make complex
+              order details harder to review, so check order size, stop levels,
+              margin impact and execution details before confirming.
+            </p>
+          </article>
+        </div>
+        <p>
+          Before trading, learn the difference between market orders, limit
+          orders, stop orders and stop-loss instructions. A stop-loss can help
+          define an exit plan, but it does not guarantee the exact execution
+          price during gaps or fast markets. Demo accounts, if available, can
+          help users learn the interface; simulated results do not reproduce all
+          the emotional, liquidity or execution pressures of live trading.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Opening an account and completing verification</h2>
+        <p>
+          Elefin's account-management information says a prospective client can
+          begin through the registration option on its website, provide
+          requested personal information and complete identity verification.
+          Verification processes commonly ask for identity and address documents
+          and may request additional information about payment ownership or
+          source of funds. Requirements can vary by location and account
+          circumstances.
+        </p>
+        <ol>
+          <li>
+            Check whether the service is legally available in your country and
+            whether the relevant entity is appropriately authorised.
+          </li>
+          <li>
+            Read the client agreement, risk disclosure, privacy notice, fee
+            schedule and withdrawal policy before registration.
+          </li>
+          <li>
+            Use the official website address typed directly into your browser.
+            Be wary of sponsored search results, impersonation accounts and
+            links sent through unsolicited messages.
+          </li>
+          <li>
+            Provide accurate information through the official secure onboarding
+            process only. Do not send identity documents to unofficial
+            social-media accounts.
+          </li>
+          <li>
+            Before depositing, confirm the account currency, payment method,
+            minimums, fees, processing times and withdrawal conditions.
+          </li>
+        </ol>
+        <p>
+          Never give a caller or online contact your password, one-time
+          passcode, full card security code or remote access to your computer. A
+          genuine support interaction should not require you to disclose your
+          password or install remote-control software. If a message pressures
+          you to deposit quickly, promises guaranteed profits or asks you to
+          transfer money to a personal wallet, stop and verify the request
+          independently.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Deposits, withdrawals and account administration</h2>
+        <p>
+          Elefin's help pages discuss funding and withdrawal procedures,
+          including identity verification, payment ownership checks and possible
+          compliance reviews. The company says clients should complete
+          verification before the first deposit. It also states that withdrawal
+          processing may depend on the payment provider, blockchain
+          confirmations, security checks and source-of-funds reviews. These are
+          descriptions of the company's published process, not a guarantee of a
+          particular processing time.
+        </p>
+        <p>
+          Before making a deposit, check the beneficiary name, payment
+          destination, currency, network and reference instructions inside the
+          official client area. For cryptocurrency transfers, confirm the asset
+          and blockchain network carefully; sending to the wrong network or
+          address may be irreversible. Keep transaction receipts and reference
+          numbers. Avoid third-party deposits or withdrawals unless the written
+          policy explicitly permits them and you have verified the arrangement
+          through official support.
+        </p>
+        <p>
+          If a deposit is not credited, collect the payment date, amount,
+          method, transaction reference and proof of payment, then contact
+          support through the details published on the official website. Do not
+          send additional money to “unlock” a withdrawal, pay an unexpected tax
+          to a private wallet, or release a balance unless you have
+          independently verified the legal basis and payment recipient. Keep all
+          communications and consider contacting your bank or payment provider
+          promptly if you suspect fraud.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Customer support and published contact channels</h2>
+        <p>
+          Elefin's contact page lists live chat, phone and email support. At the
+          time this guide was prepared, the website displayed the email address
+          support@elefin.com and the phone number +1 758 484-7956. Contact
+          details and service hours can change, so confirm them on the official
+          contact page before relying on them. When writing to support, use the
+          email address registered to your account and provide only the minimum
+          account information needed to identify the issue.
+        </p>
+        <p>
+          For a login issue, describe the platform, device, approximate time and
+          error message. For a funding question, include the transaction
+          reference and payment method but never include your password, one-time
+          codes or full payment-card details. For a withdrawal dispute, request
+          a written explanation of the status, any outstanding documents and the
+          policy clause being applied. Save copies of all messages and account
+          statements.
+        </p>
+      </section>
+
+      <section id="risk-review">
+        <h2>8. Regulation, company registration and independent checks</h2>
+        <p>
+          Regulatory status is one of the most important checks when comparing
+          brokers. Elefin's website states that Elefin Ltd is registered in
+          Saint Lucia under number 2026-00297. However, the Saint Lucia
+          Financial Services Regulatory Authority has published information
+          explaining that forex brokerage and CFD activities are not licensed or
+          regulated by the Authority under the existing Saint Lucia framework.
+          Therefore, a Saint Lucia company registration number should not be
+          interpreted as proof that the broker holds a forex or CFD
+          financial-services licence from that Authority.
+        </p>
+        <p>
+          Before considering any provider, identify the exact legal entity named
+          in the client agreement, search the relevant regulator's official
+          register, confirm that the licence covers the products being offered
+          and check whether the regulator's consumer protections apply to your
+          account. A brand name, company incorporation, platform listing or
+          payment option is not a substitute for a verified regulatory
+          permission. If a firm says it is regulated, ask for the regulator name
+          and licence number, then verify both independently using the
+          regulator's own website.
+        </p>
+        <p>
+          Independent broker-review sites have also published critical
+          assessments of Elefin, including concerns about regulatory
+          authorisation and transparency. Such reviews are secondary sources and
+          may contain opinions or claims that require independent verification.
+          Treat them as prompts for further checks rather than as a final legal
+          finding. Look for documented evidence, dates, responses from the
+          company and consistency with official regulatory information.
+        </p>
+        <p>
+          Customer-review platforms can provide insight into reported user
+          experiences, but online reviews may be incomplete, unverified or
+          unrepresentative. Read a range of recent reviews, distinguish
+          first-hand reports from promotional content, and pay particular
+          attention to repeated, specific complaints about withdrawals, account
+          restrictions, pricing or support. A positive review does not establish
+          that a broker is safe, and a negative review alone does not prove
+          misconduct.
+        </p>
+      </section>
+
+      <section id="risks">
+        <h2>9. Key risks of forex and CFD trading</h2>
+        <p>
+          CFDs are complex derivatives. Leverage can magnify both gains and
+          losses, and losses can occur quickly. Depending on the product and
+          client agreement, a trader may lose some or all of the money
+          deposited. Market gaps, slippage, spread widening, platform
+          interruptions, liquidity shortages and overnight financing charges can
+          affect outcomes. Cryptocurrency CFDs add the risk of sharp price
+          movements and market conditions that may differ from traditional
+          exchange-traded assets.
+        </p>
+        <ul>
+          <li>
+            <strong>Leverage risk:</strong> A small market move can have a large
+            impact on account equity when the position is highly leveraged.
+          </li>
+          <li>
+            <strong>Execution risk:</strong> Fast markets may result in slippage
+            or execution at a different price from the one expected.
+          </li>
+          <li>
+            <strong>Counterparty risk:</strong> You rely on the broker and its
+            contractual arrangements to administer the account and process
+            transactions.
+          </li>
+          <li>
+            <strong>Regulatory risk:</strong> Protections, complaint routes and
+            compensation arrangements depend on the legal entity and
+            jurisdiction.
+          </li>
+          <li>
+            <strong>Operational risk:</strong> Technology failures, cyber
+            incidents or payment-provider issues may affect access and
+            transactions.
+          </li>
+          <li>
+            <strong>Behavioural risk:</strong> Overtrading, revenge trading and
+            risking money needed for living expenses can compound losses.
+          </li>
+        </ul>
+        <p>
+          Consider whether you understand the product, how margin and close-out
+          work, and whether you can afford the potential loss. Do not borrow
+          money to trade, do not treat trading as a guaranteed source of income,
+          and do not rely on influencers or signal groups promising fixed
+          returns. Independent financial advice may be appropriate before making
+          a high-risk decision.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. A practical due-diligence checklist</h2>
+        <p>
+          Use the following checklist to organise research before opening an
+          account with any online broker, including Elefin:
+        </p>
+        <ul>
+          <li>
+            Confirm the legal company name and registered address in the current
+            client agreement.
+          </li>
+          <li>
+            Verify the financial-services licence on the regulator's official
+            register; do not confuse incorporation with authorisation.
+          </li>
+          <li>
+            Confirm that the firm is permitted to serve residents of your
+            country and that the product is lawful for you to use.
+          </li>
+          <li>
+            Read the full fee schedule, including spreads, commissions,
+            overnight financing, conversion and withdrawal charges.
+          </li>
+          <li>
+            Understand the broker's order execution, margin close-out, negative
+            balance and client-money policies.
+          </li>
+          <li>
+            Check withdrawal conditions before depositing, including identity
+            checks and payment-method restrictions.
+          </li>
+          <li>
+            Test the platform with a demo account if available, but remember
+            that demo execution may differ from live trading.
+          </li>
+          <li>
+            Use unique passwords and multi-factor authentication where
+            available, and secure the email account linked to the trading
+            profile.
+          </li>
+          <li>
+            Keep records of deposits, withdrawals, statements, trade
+            confirmations and support conversations.
+          </li>
+        </ul>
+      </section>
+
+      <section id="faq">
+        <h2>11. Frequently asked questions about Elefin</h2>
+        <div class="faq">
+          <h3>What is Elefin?</h3>
+          <p>
+            Elefin describes itself as an online forex and CFD trading provider
+            offering access to multiple asset classes and trading platforms. Its
+            product descriptions and terms should be checked on the official
+            website before making a decision.
+          </p>
+        </div>
+        <div class="faq">
+          <h3>Which markets does Elefin advertise?</h3>
+          <p>
+            Its website lists forex, indices, cryptocurrency CFDs, shares,
+            metals and energy or commodity markets. Actual instruments and
+            conditions may depend on account and jurisdiction.
+          </p>
+        </div>
+        <div class="faq">
+          <h3>Which platforms are listed?</h3>
+          <p>
+            Elefin's platform page lists MetaTrader 5, MetaTrader 4 and a
+            browser-based Elefin WebTerminal. Confirm current availability for
+            your account.
+          </p>
+        </div>
+        <div class="faq">
+          <h3>What is the minimum deposit?</h3>
+          <p>
+            The homepage has advertised a $50 minimum for Standard and $500 for
+            PRO accounts. These figures can change and should be confirmed in
+            the current account terms. A minimum deposit is not a recommendation
+            to deposit.
+          </p>
+        </div>
+        <div class="faq">
+          <h3>Does Elefin offer high leverage?</h3>
+          <p>
+            Elefin advertises leverage up to 1:2000, subject to instrument,
+            account, client and jurisdictional conditions. High leverage
+            substantially increases risk and can accelerate losses.
+          </p>
+        </div>
+        <div class="faq">
+          <h3>Is Elefin regulated in Saint Lucia?</h3>
+          <p>
+            Elefin says Elefin Ltd is registered in Saint Lucia. The Saint Lucia
+            FSRA has stated that forex brokerage and CFD activities are not
+            licensed or regulated by the Authority under the current framework.
+            Company registration should not be described as a financial-services
+            licence.
+          </p>
+        </div>
+        <div class="faq">
+          <h3>Can users in every country open an account?</h3>
+          <p>
+            No. Elefin publishes a restricted-regions notice and says it does
+            not provide services where doing so would conflict with local laws
+            or regulations. Check the latest eligibility terms and local law
+            before registering.
+          </p>
+        </div>
+        <div class="faq">
+          <h3>Is CFD trading suitable for beginners?</h3>
+          <p>
+            CFDs are complex, leveraged products and may not be suitable for
+            inexperienced traders. Learn how margin, spreads, slippage and
+            overnight charges work before considering live trading.
+          </p>
+        </div>
+        <div class="faq">
+          <h3>How can I contact Elefin?</h3>
+          <p>
+            The official contact page lists live chat, phone and support email.
+            Confirm the current details directly on Elefin's website before
+            sending personal or account information.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>12. Conclusion: research first, decide carefully</h2>
+        <p>
+          Elefin's website promotes a multi-asset CFD offering, Standard and PRO
+          account structures, MT4 and MT5 access, a browser terminal and a range
+          of trading tools. Those features may be relevant to someone
+          researching online trading services, but product variety and
+          attractive headline conditions should never replace careful checks of
+          regulation, legal entity, fees, execution and withdrawals.
+        </p>
+        <p>
+          The most important distinction in this review is between a company's
+          registration and permission to provide regulated financial services.
+          Elefin states that it is registered in Saint Lucia, while the Saint
+          Lucia FSRA explains that forex and CFD brokerage activities are not
+          licensed or regulated by the Authority. Readers should take that
+          distinction seriously, check the rules in their own jurisdiction and
+          consider whether the protections available are sufficient for the
+          risks involved.
+        </p>
+        <p>
+          No broker can remove the market risk inherent in leveraged
+          derivatives. Take time to understand the contract, practise with tools
+          where appropriate, use conservative risk limits and never trade with
+          money you cannot afford to lose. This guide is educational only and is
+          not investment, legal, tax or financial advice.
+        </p>
+      </section>
+
+      <section>
+        <h2>Sources and further reading</h2>
+        <ul class="sources">
+          <li>
+            <a
+              href="https://elefin-markets.github.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Elefin official website</a
+            >
+            — product overview, advertised account features and risk disclosure.
+          </li>
+          <li>
+            <a
+              href="https://elefin-markets.github.io/#markets"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Elefin markets page</a
+            >
+            — asset classes and instrument descriptions.
+          </li>
+          <li>
+            <a
+              href="https://elefin-markets.github.io/#platform"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Elefin trading platforms</a
+            >
+            — MT4, MT5 and WebTerminal information.
+          </li>
+          <li>
+            <a
+              href="https://elefin-markets.github.io/#faq"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Elefin account management FAQ</a
+            >
+            — registration and account administration.
+          </li>
+          <li>
+            <a
+              href="https://elefin-markets.github.io/#faq"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Elefin security and compliance FAQ</a
+            >
+            — company details and compliance information.
+          </li>
+          <li>
+            <a
+              href="https://elefin-markets.github.io/#contact"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Elefin contact page</a
+            >
+            — published support channels.
+          </li>
+          <li>
+            <a
+              href="https://www.fsrastlucia.org/images/FSRA2024v6.5Final.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Saint Lucia Financial Services Regulatory Authority annual
+              report</a
+            >
+            — statement concerning forex and CFD brokerage regulation in Saint
+            Lucia.
+          </li>
+          <li>
+            <a
+              href="https://brokerlistings.com/scams/elefin"
+              target="_blank"
+              rel="noopener noreferrer"
+              >BrokerListings Elefin review</a
+            >
+            — independent secondary-source assessment; review claims
+            independently.
+          </li>
+        </ul>
+      </section>
+      <div class="notice risk">
+        <strong>CFD risk warning:</strong> Trading derivatives, including CFDs
+        and forex, involves a high level of risk and may not be suitable for all
+        investors. Leverage magnifies losses. You may lose some or all of your
+        invested capital. Check legal eligibility and regulatory protections in
+        your jurisdiction before trading.
+      </div>
+    </main>
+    <footer class="foot">
+      <div class="wrap">
+        <strong>Elefin Trading Guide</strong><br />Independent informational
+        content. Not operated, endorsed or approved by Elefin. No account
+        opening, login or payment form is provided on this page. <br /><a
+          href="https://elefin-markets.github.io/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Official Elefin website</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>

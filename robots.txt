@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elefin-markets.github.io/thub.io/sitemap.xml
